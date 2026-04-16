@@ -1,0 +1,65 @@
+/* ============================================================
+   CSSカスタムプロパティ（デザイントークン）
+   ここを書き換えれば、サイト全体の配色・余白・角丸を調整可能
+   ============================================================ */
+
+:root {
+  /* ブランドカラー — パープル × ピンク × シアンのグラデーション */
+  --color-primary: #6C5CE7;      /* メインパープル */
+  --color-secondary: #FD79A8;    /* サブピンク */
+  --color-accent: #00D4FF;       /* アクセントシアン */
+
+  /* グラデーション */
+  --gradient-brand: linear-gradient(135deg, #6C5CE7 0%, #FD79A8 50%, #00D4FF 100%);
+  --gradient-hero: linear-gradient(135deg, #6C5CE7 0%, #FD79A8 100%);
+  --gradient-card: linear-gradient(135deg, rgba(108, 92, 231, 0.08), rgba(253, 121, 168, 0.08));
+
+  /* ベースカラー */
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F8F9FC;
+  --color-border: rgba(26, 26, 46, 0.08);
+
+  /* 文字色 */
+  --color-text: #1A1A2E;
+  --color-text-muted: #5A5A75;
+  --color-text-invert: #FFFFFF;
+
+  /* シャドウ */
+  --shadow-sm: 0 2px 8px rgba(26, 26, 46, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 26, 46, 0.08);
+  --shadow-lg: 0 20px 60px rgba(108, 92, 231, 0.18);
+  --shadow-glow: 0 10px 40px rgba(108, 92, 231, 0.35);
+
+  /* 角丸 */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px;
+
+  /* 余白 */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 80px;
+  --space-2xl: 120px;
+
+  /* レイアウト */
+  --container-max: 1200px;
+  --header-height: 72px;
+
+  /* タイポグラフィ */
+  --font-sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-jp: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* トランジション */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index */
+  --z-header: 100;
+  --z-mobile-nav: 200;
+  --z-chatbot: 300;
+}

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <!-- レスポンシブ対応のためビューポートを指定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurora AI Consultingは、AI戦略立案からLLM導入支援まで、企業のAI活用を一気通貫で支援するコンサルティングファームです。" />
+  <title>Aurora AI Consulting | AIで、ビジネスの次の一手を。</title>
+
+  <!-- Google Fonts（英数字: Inter / 日本語: Noto Sans JP） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <!-- スタイルシート（順番が重要：reset → variables → style → chatbot） -->
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/chatbot.css" />
+
+  <!-- ファビコン（インラインSVGのデータURI） -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236C5CE7'/%3E%3Cstop offset='100%25' stop-color='%23FD79A8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='40' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- ============================================================
+       ヘッダー / ナビゲーション
+       ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- ロゴ（ブランド名はここを書き換えれば一括変更可能） -->
+      <a href="#top" class="brand" aria-label="Aurora AI Consulting ホーム">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- ロゴマーク（グラデーションの球体＋軌道） -->
+          <svg viewBox="0 0 40 40" width="36" height="36">
+            <defs>
+              <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6C5CE7" />
+                <stop offset="50%" stop-color="#FD79A8" />
+                <stop offset="100%" stop-color="#00D4FF" />
+              </linearGradient>
+            </defs>
+            <circle cx="20" cy="20" r="14" fill="url(#logoGrad)" />
+            <ellipse cx="20" cy="20" rx="18" ry="7" fill="none" stroke="url(#logoGrad)" stroke-width="1.5" transform="rotate(-25 20 20)" />
+          </svg>
+        </span>
+        <span class="brand-text" data-brand>Aurora AI</span>
+      </a>
+
+      <!-- PC用ナビゲーション -->
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#services">事業紹介</a></li>
+          <li><a href="#about">会社概要</a></li>
+          <li><a href="#news">ニュース</a></li>
+          <li><a href="#careers">採用情報</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <!-- モバイル用ハンバーガーボタン -->
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- モバイル用オーバーレイメニュー -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="#services">事業紹介</a></li>
+        <li><a href="#about">会社概要</a></li>
+        <li><a href="#news">ニュース</a></li>
+        <li><a href="#careers">採用情報</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================================================
+         ヒーローセクション
+         ============================================================ -->
+    <section class="hero">
+      <!-- 背景の動くブロブ（装飾） -->
+      <div class="hero-blobs" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">AI Strategy × Business Growth</p>
+        <h1 class="hero-title">
+          AIで、<br />
+          <span class="gradient-text">ビジネスの次の一手を。</span>
+        </h1>
+        <p class="hero-lead">
+          戦略立案から実装・人材育成まで。<br class="sp-only" />
+          Aurora AI Consultingは、企業のAI活用を一気通貫で支援します。
+        </p>
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary">サービスを見る</a>
+          <a href="#contact" class="btn btn-ghost">無料相談する</a>
+        </div>
+
+        <!-- 下方向の装飾スクロールヒント -->
+        <div class="scroll-hint" aria-hidden="true">
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         事業紹介 (Services)
+         ============================================================ -->
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Services</p>
+          <h2 class="section-title">事業紹介</h2>
+          <p class="section-lead">
+            企業のフェーズと課題に合わせて、最適なAI活用を設計・実装します。
+          </p>
+        </header>
+
+        <div class="service-grid">
+          <!-- カード1 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40">
+                <path d="M24 6 L42 16 L42 32 L24 42 L6 32 L6 16 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="24" cy="24" r="5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>AI戦略コンサルティング</h3>
+            <p>経営課題からAI活用機会を洗い出し、投資対効果の高いロードマップを設計します。</p>
+            <ul class="service-tags">
+              <li>業務診断</li>
+              <li>PoC設計</li>
+              <li>ROI試算</li>
+            </ul>
+          </article>
+
+          <!-- カード2 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40">
+                <rect x="6" y="10" width="36" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M12 30 L20 22 L26 26 L36 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>データ分析基盤構築</h3>
+            <p>散在するデータを統合し、経営判断とAI学習に活用できる分析基盤を構築します。</p>
+            <ul class="service-tags">
+              <li>DWH設計</li>
+              <li>ETL構築</li>
+              <li>BI導入</li>
+            </ul>
+          </article>
+
+          <!-- カード3 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40">
+                <circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M16 20 C 20 16, 28 16, 32 20 M16 28 C 20 32, 28 32, 32 28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>LLM導入支援</h3>
+            <p>Claudeをはじめとする大規模言語モデルを、業務に組み込むための設計・開発・運用をご支援します。</p>
+            <ul class="service-tags">
+              <li>RAG構築</li>
+              <li>プロンプト設計</li>
+              <li>API連携</li>
+            </ul>
+          </article>
+
+          <!-- カード4 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40">
+                <path d="M24 8 L32 16 L24 24 L16 16 Z" fill="currentColor" opacity="0.4"/>
+                <path d="M12 28 C 12 36, 36 36, 36 28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="24" cy="16" r="4" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>AI人材育成研修</h3>
+            <p>経営層から現場担当者まで、それぞれのレイヤーに合わせたAIリテラシー研修を提供します。</p>
+            <ul class="service-tags">
+              <li>役員向け</li>
+              <li>DX推進</li>
+              <li>エンジニア向け</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         会社概要 (About)
+         ============================================================ -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title">会社概要</h2>
+          <p class="section-lead">テクノロジーと人の可能性を、最大化する。</p>
+        </header>
+
+        <div class="about-grid">
+          <!-- 左: 理念 -->
+          <div class="about-philosophy reveal">
+            <div class="philosophy-item">
+              <span class="philosophy-label">Mission</span>
+              <h3>AIで、あらゆる企業の意思決定をアップデートする。</h3>
+              <p>最先端の技術を、現場で使える形に翻訳し、社会実装することが私たちの使命です。</p>
+            </div>
+            <div class="philosophy-item">
+              <span class="philosophy-label">Vision</span>
+              <h3>日本のすべての企業に、専属のAIチームを。</h3>
+              <p>外部のパートナーではなく、クライアントに寄り添う「もう一つのAI組織」を目指します。</p>
+            </div>
+            <div class="philosophy-item">
+              <span class="philosophy-label">Value</span>
+              <h3>Curiosity, Craft, Candor.</h3>
+              <p>好奇心を持って学び、職人のように作り、率直に議論する。この3つを大切にしています。</p>
+            </div>
+          </div>
+
+          <!-- 右: 会社基本情報 -->
+          <div class="about-info reveal">
+            <h3 class="about-info-title">Company Profile</h3>
+            <dl class="info-table">
+              <div>
+                <dt>会社名</dt>
+                <dd>Aurora AI Consulting 株式会社</dd>
+              </div>
+              <div>
+                <dt>設立</dt>
+                <dd>2022年 4月</dd>
+              </div>
+              <div>
+                <dt>代表取締役</dt>
+                <dd>山田 太郎</dd>
+              </div>
+              <div>
+                <dt>所在地</dt>
+                <dd>東京都渋谷区神南1-2-3 Aurora Tower 9F</dd>
+              </div>
+              <div>
+                <dt>従業員数</dt>
+                <dd>48名（2026年4月現在）</dd>
+              </div>
+              <div>
+                <dt>事業内容</dt>
+                <dd>AI戦略コンサルティング／データ基盤構築／LLM導入支援／AI人材育成研修</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ニュース (News) — JSで動的描画
+         ============================================================ -->
+    <section id="news" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">News</p>
+          <h2 class="section-title">ニュース・お知らせ</h2>
+          <p class="section-lead">プレスリリースや最新情報をお届けします。</p>
+        </header>
+
+        <div class="news-grid" id="newsGrid" aria-live="polite">
+          <!-- main.js が news.json から描画 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         採用情報 (Careers)
+         ============================================================ -->
+    <section id="careers" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Careers</p>
+          <h2 class="section-title">採用情報</h2>
+          <p class="section-lead">一緒に、AIで社会を前進させる仲間を募集しています。</p>
+        </header>
+
+        <div class="careers-grid">
+          <article class="career-card reveal">
+            <span class="career-tag">Consulting</span>
+            <h3>AIコンサルタント</h3>
+            <p>クライアントの経営課題を起点に、AI活用戦略の立案から実行支援までをリードしていただきます。</p>
+            <a href="#contact" class="career-link">詳しく見る →</a>
+          </article>
+          <article class="career-card reveal">
+            <span class="career-tag">Engineering</span>
+            <h3>データサイエンティスト</h3>
+            <p>LLMや機械学習モデルを活用した分析・開発を担当。PoCから本番運用までを一気通貫で担います。</p>
+            <a href="#contact" class="career-link">詳しく見る →</a>
+          </article>
+          <article class="career-card reveal">
+            <span class="career-tag">PM</span>
+            <h3>プロジェクトマネージャー</h3>
+            <p>複数のAIプロジェクトを横断でマネジメント。クライアントとの信頼関係を軸に、価値提供を最大化します。</p>
+            <a href="#contact" class="career-link">詳しく見る →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         お問い合わせ (Contact)
+         ============================================================ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="section-lead">ご相談・ご質問はフォームまたは右下のチャットボットからお気軽にどうぞ。</p>
+        </header>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label>
+              <span>お名前 <em>*</em></span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              <span>会社名</span>
+              <input type="text" name="company" autocomplete="organization" />
+            </label>
+          </div>
+          <label>
+            <span>メールアドレス <em>*</em></span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>
+            <span>お問い合わせ内容 <em>*</em></span>
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">送信する</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       フッター
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text" data-brand>Aurora AI Consulting</span>
+        <p>AIで、ビジネスの次の一手を。</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <ul>
+          <li><a href="#services">事業紹介</a></li>
+          <li><a href="#about">会社概要</a></li>
+          <li><a href="#news">ニュース</a></li>
+          <li><a href="#careers">採用情報</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="footer-sns" aria-label="公式SNS">
+        <!-- SNSアイコン（ダミーリンク） -->
+        <a href="#" aria-label="X（旧Twitter）">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.654l-5.214-6.817-5.966 6.817H1.683l7.73-8.835L1.254 2.25h6.81l4.713 6.231zM16.17 19.77h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12m1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0"/></svg>
+        </a>
+        <a href="#" aria-label="note">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4 4h16v16H4zm3 3v10h2V7zm4 0v10h2V9l4 8h2V7h-2v8l-4-8z"/></svg>
+        </a>
+      </div>
+      <p class="copyright">© 2026 Aurora AI Consulting, Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       チャットボットウィジェット
+       ============================================================ -->
+  <!-- トグルボタン（右下固定） -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="チャットボットを開く" aria-expanded="false" aria-controls="chatbotWindow">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 1 0 5.6 18.3l3.4 1-1-3.4A10 10 0 0 0 12 2m-4 9a1.2 1.2 0 1 1 0 2.4A1.2 1.2 0 0 1 8 11m4 0a1.2 1.2 0 1 1 0 2.4A1.2 1.2 0 0 1 12 11m4 0a1.2 1.2 0 1 1 0 2.4A1.2 1.2 0 0 1 16 11"/>
+    </svg>
+  </button>
+
+  <!-- チャットウィンドウ -->
+  <div class="chatbot-window" id="chatbotWindow" role="dialog" aria-modal="false" aria-labelledby="chatbotTitle" aria-hidden="true">
+    <header class="chatbot-header">
+      <div>
+        <p class="chatbot-title" id="chatbotTitle">Aurora AI サポート</p>
+        <p class="chatbot-status"><span class="dot"></span>オンライン</p>
+      </div>
+      <button class="chatbot-close" id="chatbotClose" aria-label="チャットボットを閉じる">×</button>
+    </header>
+    <div class="chatbot-messages" id="chatbotMessages" aria-live="polite"></div>
+    <div class="chatbot-quick" id="chatbotQuick"></div>
+    <form class="chatbot-input" id="chatbotForm" autocomplete="off">
+      <input type="text" id="chatbotInput" placeholder="ご質問を入力してください…" aria-label="メッセージを入力" />
+      <button type="submit" aria-label="送信">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- スクリプト（defer で読み込み順序を保証） -->
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/chatbot.js" defer></script>
+</body>
+</html>
