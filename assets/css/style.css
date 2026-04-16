@@ -339,33 +339,6 @@ body {
   66% { transform: translate(-30px, 40px) scale(0.95); }
 }
 
-.scroll-hint {
-  position: absolute;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 22px;
-  height: 36px;
-  border: 2px solid var(--color-text-muted);
-  border-radius: var(--radius-full);
-  opacity: 0.6;
-}
-
-.scroll-hint span {
-  display: block;
-  width: 4px;
-  height: 8px;
-  background: var(--color-text-muted);
-  border-radius: 2px;
-  margin: 6px auto 0;
-  animation: scroll-bounce 1.8s ease-in-out infinite;
-}
-
-@keyframes scroll-bounce {
-  0%, 100% { transform: translateY(0); opacity: 1; }
-  50% { transform: translateY(12px); opacity: 0; }
-}
-
 /* ============================================================
    セクション共通
    ============================================================ */
